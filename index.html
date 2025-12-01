@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ainhoa Plata - Desarrolladora Web</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top navbar-dark custom-navbar">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#hero">
+                <i class="bi bi-code-square"></i> Ainhoa
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav gap-3">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#hero">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">Sobre Mí</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Tecnologías</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Proyectos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section d-flex align-items-center justify-content-center min-vh-100">
+        <div class="container position-relative z-3">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <div class="hero-content">
+                        <h1 class="display-3 fw-bold mb-4">
+                            Hola, soy <span class="gradient-text">Ainhoa Plata</span>
+                        </h1>
+                        <p class="fs-5 mb-4 text-muted-light">Desarrolladora Web Junior apasionada por crear soluciones digitales modernas y funcionales. Especializada en Frontend, Backend y Base de Datos.</p>
+                        <div class="d-flex gap-3 mb-5 flex-wrap">
+                            <a href="#projects" class="btn btn-gradient btn-lg rounded-pill px-5">Ver Proyectos</a>
+                            <a href="#contact" class="btn btn-outline-light btn-lg rounded-pill px-5">Contactarme</a>
+                        </div>
+                        <div class="social-links d-flex gap-4">
+                            <a href="https://github.com/P14T4" target="_blank" class="social-link">
+                                <i class="bi bi-github"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/ainhoa-plata-del-r%C3%ADo-78447b234/" target="_blank" class="social-link">
+                                <i class="bi bi-linkedin"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image">
+                        <div class="floating-card card-1">
+                            <i class="bi bi-code"></i>
+                        </div>
+                        <div class="floating-card card-2">
+                            <i class="bi bi-database"></i>
+                        </div>
+                        <div class="floating-card card-3">
+                            <i class="bi bi-palette"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-bg"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5 section-spacing">
+        <div class="container">
+            <div class="row align-items-center gap-5">
+                <div class="col-lg-5">
+                    <img src="https://placehold.co/400x450/1a1a2e/60a5fa?text=Ainhoa+Plata" alt="Ainhoa" class="img-fluid rounded-4 shadow-lg">
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="section-title mb-4">Sobre <span class="gradient-text">Mí</span></h2>
+                    <p class="fs-5 mb-4 text-muted-light">Soy una desarrolladora web junior con pasión por crear experiencias digitales excepcionales. Con experiencia en tecnologías modernas como HTML5, CSS3, JavaScript, Bootstrap, Java y PHP, me especializo en desarrollar soluciones web completas y responsive.</p>
+                    <p class="fs-5 mb-4 text-muted-light">Mi objetivo es transformar ideas en realidad, combinando diseño creativo con funcionalidad robusta. Siempre estoy aprendiendo y mejorando mis habilidades en el mundo del desarrollo web.</p>
+                    <div class="row gap-4 mt-4">
+                        <div class="col-md-6">
+                            <h5 class="mb-3 gradient-text"><i class="bi bi-geo-alt"></i> Ciudad</h5>
+                            <p class="text-white">Sevilla, España</p>
+                        </div>
+                        <div class="col-md-6">
+                            <h5 class="mb-3 gradient-text"><i class="bi bi-envelope"></i> Email</h5>
+                            <p class="text-white">a.plata.dr04@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-5 section-spacing bg-dark-custom">
+        <div class="container">
+            <h2 class="section-title mb-5 text-center">Mis <span class="gradient-text">Tecnologías</span></h2>
+            
+            <!-- Frontend -->
+            <div class="mb-5">
+                <div class="skill-category-header mb-4">
+                    <i class="bi bi-code"></i>
+                    <h3>Frontend</h3>
+                </div>
+                <div class="row g-4">
+                    <div class="col-6 col-md-3 col-lg-2">
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="bi bi-filetype-html text-danger"></i></div>
+                            <h5>HTML5</h5>
+                            <p class="text-muted-light">Estructura</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3 col-lg-2">
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="bi bi-filetype-css text-info"></i></div>
+                            <h5>CSS3</h5>
+                            <p class="text-muted-light">Estilos</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3 col-lg-2">
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="bi bi-filetype-js text-warning"></i></div>
+                            <h5>JavaScript</h5>
+                            <p class="text-muted-light">Interactividad</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3 col-lg-2">
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="bi bi-bootstrap text-primary"></i></div>
+                            <h5>Bootstrap</h5>
+                            <p class="text-muted-light">Framework</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Backend -->
+            <div class="mb-5">
+                <div class="skill-category-header mb-4">
+                    <i class="bi bi-server"></i>
+                    <h3>Backend</h3>
+                </div>
+                <div class="row g-4">
+                    <div class="col-6 col-md-3 col-lg-2">
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="bi bi-cup-hot text-warning"></i></div>
+                            <h5>Java</h5>
+                            <p class="text-muted-light">OOP</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3 col-lg-2">
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="bi bi-filetype-php text-primary"></i></div>
+                            <h5>PHP</h5>
+                            <p class="text-muted-light">Servidor</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Database -->
+            <div class="mb-5">
+                <div class="skill-category-header mb-4">
+                    <i class="bi bi-database"></i>
+                    <h3>Base de Datos</h3>
+                </div>
+                <div class="row g-4">
+                    <div class="col-6 col-md-3 col-lg-2">
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="bi bi-database text-success"></i></div>
+                            <h5>MySQL</h5>
+                            <p class="text-muted-light">SQL</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3 col-lg-2">
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="bi bi-database text-danger"></i></div>
+                            <h5>Oracle</h5>
+                            <p class="text-muted-light">Enterprise</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DevOps -->
+            <div>
+                <div class="skill-category-header mb-4">
+                    <i class="bi bi-gear"></i>
+                    <h3>DevOps & Herramientas</h3>
+                </div>
+                <div class="row g-4">
+                    <div class="col-6 col-md-3 col-lg-2">
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="bi bi-box-seam text-info"></i></div>
+                            <h5>Docker</h5>
+                            <p class="text-muted-light">Contenedores</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-5 section-spacing">
+        <div class="container">
+            <h2 class="section-title mb-5 text-center">Mis <span class="gradient-text">Proyectos</span></h2>
+            <div class="row g-5">
+                <!-- Project 1 -->
+                <div class="col-lg-6">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://placehold.co/500x300/1a1a2e/60a5fa?text=Taskflow" alt="Taskflow">
+                        </div>
+                        <div class="project-content">
+                            <h3>Taskflow</h3>
+                            <p class="text-muted-light">Aplicación inteligente de gestión de tareas que permite organizar, priorizar y realizar seguimiento de tareas diarias de forma eficiente. Desarrollada con tecnologías modernas de frontend y backend.</p>
+                            <div class="project-tags mb-3">
+                                <span class="tag">HTML5</span>
+                                <span class="tag">CSS3</span>
+                                <span class="tag">PHP</span>
+                            </div>
+                            <a href="https://github.com/P14T4/Plata_DelRio_Ainhoa_Taskflow" target="_blank" class="btn btn-gradient btn-sm rounded-pill">Ver Código <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="col-lg-6">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://placehold.co/500x300/1a1a2e/60a5fa?text=Buscador+Vuelos" alt="Buscador de Vuelos">
+                        </div>
+                        <div class="project-content">
+                            <h3>Buscador de Vuelos</h3>
+                            <p class="text-muted-light">Plataforma de búsqueda y comparación de vuelos con filtros avanzados. Los usuarios pueden encontrar las mejores opciones de viaje disponibles con interfaz intuitiva y responsive.</p>
+                            <div class="project-tags mb-3">
+                                <span class="tag">HTML5</span>
+                                <span class="tag">CSS3</span>
+                                <span class="tag">JS</span>
+                            </div>
+                            <a href="https://github.com/P14T4/BuscadorVuelos" target="_blank" class="btn btn-gradient btn-sm rounded-pill">Ver Código <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 section-spacing bg-dark-custom">
+        <div class="container">
+            <h2 class="section-title mb-5 text-center">¿Tienes un <span class="gradient-text">Proyecto</span>? Hablemos</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-6">
+                    <form class="contact-form" onsubmit="handleSubmit(event)">
+                        <div class="mb-4">
+                            <label for="name" class="form-label">Nombre Completo</label>
+                            <input type="text" class="form-control" id="name" name="name" required>
+                        </div>
+                        <div class="mb-4">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" name="email" required>
+                        </div>
+                        <div class="mb-4">
+                            <label for="subject" class="form-label">Asunto</label>
+                            <input type="text" class="form-control" id="subject" name="subject" required>
+                        </div>
+                        <div class="mb-4">
+                            <label for="message" class="form-label">Mensaje</label>
+                            <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-gradient btn-lg w-100 rounded-pill">
+                            <i class="bi bi-send"></i> Enviar Mensaje
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-4 text-center text-muted-light border-top">
+        <div class="container">
+            <p class="mb-0">&copy; 2025 Ainhoa Plata. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
