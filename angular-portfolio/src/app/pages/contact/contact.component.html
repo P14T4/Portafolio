@@ -1,0 +1,68 @@
+<!-- Contact Section -->
+<section id="contacto" class="contact">
+    <div class="container">
+        <h2 class="section-title">{{ 'CONTACT.TITLE' | translate }}</h2>
+
+        <div class="contact-content">
+            <div class="contact-info">
+                <a href="mailto:a.plata.dr04@gmail.com" class="info-card">
+                    <i class="bi bi-envelope"></i>
+                    <h3>{{ 'CONTACT.EMAIL' | translate }}</h3>
+                    <p>a.plata.dr04@gmail.com</p>
+                </a>
+                <a href="https://www.linkedin.com/in/ainhoa-plata-del-r%C3%ADo-78447b234/" target="_blank"
+                    class="info-card">
+                    <i class="bi bi-linkedin"></i>
+                    <h3>LinkedIn</h3>
+                    <p>linkedin.com/in/ainhoa-plata</p>
+                </a>
+                <a href="https://github.com/P14T4" target="_blank" class="info-card">
+                    <i class="bi bi-github"></i>
+                    <h3>GitHub</h3>
+                    <p>github.com/P14T4</p>
+                </a>
+            </div>
+
+            <div class="contact-form mt-5">
+                <h3 class="mb-4 text-center text-white">{{ 'CONTACT.FORM_TITLE' | translate }}</h3>
+                <form [formGroup]="contactForm" (ngSubmit)="onSubmit()">
+                    <div class="mb-3">
+                        <label for="name" class="form-label">{{ 'CONTACT.NAME' | translate }}</label>
+                        <input type="text" id="name" class="form-control" formControlName="name"
+                            [class.is-invalid]="submitted && contactForm.get('name')?.invalid">
+                        <div class="invalid-feedback"
+                            *ngIf="submitted && contactForm.get('name')?.errors?.['required']">
+                            {{ 'CONTACT.REQUIRED_NAME' | translate }}
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">{{ 'CONTACT.EMAIL' | translate }}</label>
+                        <input type="email" id="email" class="form-control" formControlName="email"
+                            [class.is-invalid]="submitted && contactForm.get('email')?.invalid">
+                        <div class="invalid-feedback"
+                            *ngIf="submitted && contactForm.get('email')?.errors?.['required']">
+                            {{ 'CONTACT.REQUIRED_EMAIL' | translate }}
+                        </div>
+                        <div class="invalid-feedback" *ngIf="submitted && contactForm.get('email')?.errors?.['email']">
+                            {{ 'CONTACT.INVALID_EMAIL' | translate }}
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="message" class="form-label">{{ 'CONTACT.MESSAGE' | translate }}</label>
+                        <textarea id="message" rows="5" class="form-control" formControlName="message"
+                            [class.is-invalid]="submitted && contactForm.get('message')?.invalid"></textarea>
+                        <div class="invalid-feedback"
+                            *ngIf="submitted && contactForm.get('message')?.errors?.['required']">
+                            {{ 'CONTACT.REQUIRED_MSG' | translate }}
+                        </div>
+                        <div class="invalid-feedback"
+                            *ngIf="submitted && contactForm.get('message')?.errors?.['minlength']">
+                            {{ 'CONTACT.MIN_MSG' | translate }}
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-gradient w-100 py-2">{{ 'CONTACT.SEND' | translate }}</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>

@@ -1,0 +1,128 @@
+<!-- Hero Section -->
+<section id="hero" class="hero-section d-flex align-items-center justify-content-center min-vh-100">
+    <div class="container position-relative z-3">
+        <div class="row align-items-center">
+            <div class="col-lg-6 mb-5 mb-lg-0">
+                <div class="hero-content">
+                    <h1 class="display-3 fw-bold mb-4">
+                        {{ 'HERO.GREETING' | translate }} <span class="gradient-text">Ainhoa Plata</span>
+                    </h1>
+                    <p class="fs-5 mb-4 text-muted-light">{{ 'HERO.ROLE' | translate }}</p>
+                    <div class="d-flex gap-3 mb-5 flex-wrap">
+                        <a routerLink="/portfolio" class="btn btn-gradient btn-lg rounded-pill px-5">{{
+                            'HERO.BTN_PROJECTS' | translate }}</a>
+                        <a routerLink="/contact" class="btn btn-outline-light btn-lg rounded-pill px-5">{{
+                            'HERO.BTN_CONTACT' | translate }}</a>
+                    </div>
+                    <div class="social-links d-flex gap-4">
+                        <a href="https://github.com/P14T4" target="_blank" class="social-link">
+                            <i class="bi bi-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/ainhoa-plata-del-r%C3%ADo-78447b234/" target="_blank"
+                            class="social-link">
+                            <i class="bi bi-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <!-- Image section unchanged -->
+            <div class="col-lg-6">
+                <div class="hero-image">
+                    <div class="floating-card card-1"><i class="bi bi-code"></i></div>
+                    <div class="floating-card card-2"><i class="bi bi-database"></i></div>
+                    <div class="floating-card card-3"><i class="bi bi-palette"></i></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="hero-bg"></div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="py-5 section-spacing">
+    <div class="container">
+        <div class="row align-items-center gap-5">
+            <div class="col-lg-5">
+                <img src="https://placehold.co/400x450/1a1a2e/60a5fa?text=Ainhoa+Plata" alt="Ainhoa"
+                    class="img-fluid rounded-4 shadow-lg">
+            </div>
+            <div class="col-lg-6">
+                <h2 class="section-title mb-4">{{ 'ABOUT.TITLE' | translate }} <span class="gradient-text">{{ 'ABOUT.ME'
+                        | translate }}</span></h2>
+                <p class="fs-5 mb-4 text-muted-light">{{ 'ABOUT.DESC1' | translate }}</p>
+                <p class="fs-5 mb-4 text-muted-light">{{ 'ABOUT.DESC2' | translate }}</p>
+                <div class="row gap-4 mt-4">
+                    <div class="col-md-6">
+                        <h5 class="mb-3 gradient-text"><i class="bi bi-geo-alt"></i> {{ 'ABOUT.CITY_LABEL' | translate
+                            }}</h5>
+                        <p class="text-white">{{ 'ABOUT.CITY_VAL' | translate }}</p>
+                    </div>
+                    <div class="col-md-6">
+                        <h5 class="mb-3 gradient-text"><i class="bi bi-envelope"></i> {{ 'ABOUT.EMAIL_LABEL' | translate
+                            }}</h5>
+                        <p class="text-white">a.plata.dr04@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Skills Section -->
+<section id="skills" class="skills">
+    <div class="container">
+        <h2 class="section-title">{{ 'SKILLS.TITLE' | translate }}</h2>
+        <div class="skills-grid">
+            <!-- Lenguajes -->
+            <div class="skill-category">
+                <h3><i class="bi bi-code"></i> {{ 'SKILLS.LANGUAGES' | translate }}</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag javascript">JavaScript</span>
+                    <span class="skill-tag java">Java</span>
+                    <span class="skill-tag cplusplus">PHP</span>
+                    <span class="skill-tag sql">SQL</span>
+                    <span class="skill-tag html">HTML/CSS</span>
+                </div>
+            </div>
+            <!-- Frontend -->
+            <div class="skill-category">
+                <h3><i class="bi bi-palette"></i> {{ 'SKILLS.FRONTEND' | translate }}</h3>
+                <div class="skill-tags"><span class="skill-tag bootstrap">Bootstrap</span></div>
+            </div>
+            <!-- Backend -->
+            <div class="skill-category">
+                <h3><i class="bi bi-server"></i> {{ 'SKILLS.BACKEND' | translate }}</h3>
+                <div class="skill-tags"><span class="skill-tag nodejs">Node.js</span></div>
+            </div>
+            <!-- DB -->
+            <div class="skill-category">
+                <h3><i class="bi bi-database"></i> {{ 'SKILLS.DB' | translate }}</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag mysql">MySQL</span>
+                    <span class="skill-tag elasticsearch">HeidiSQL</span>
+                    <span class="skill-tag firebase">Oracle SQL Developer</span>
+                    <span class="skill-tag firebase">Beekeeper SQL</span>
+                </div>
+            </div>
+            <!-- Cloud -->
+            <div class="skill-category">
+                <h3><i class="bi bi-cloud"></i> {{ 'SKILLS.DEVOPS' | translate }}</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag aws">AWS</span>
+                    <span class="skill-tag docker">Docker</span>
+                </div>
+            </div>
+            <!-- Tools -->
+            <div class="skill-category">
+                <h3><i class="bi bi-tools"></i> {{ 'SKILLS.TOOLS' | translate }}</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag git">Git/GitHub</span>
+                    <span class="skill-tag jira">Eclipse</span>
+                    <span class="skill-tag vscode">VS Code</span>
+                    <span class="skill-tag postman">Postman</span>
+                    <span class="skill-tag linux">Linux</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

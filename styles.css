@@ -46,6 +46,144 @@ body::before {
     z-index: 2;
 }
 
+/* Projects Section */
+.projects {
+    padding: 100px 20px;
+    background-color: var(--darker);
+    border-top: 1px solid var(--border-color);
+    position: relative;
+    z-index: 2;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 1rem;
+    color: #fff;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: var(--text-light);
+    font-size: 1.1rem;
+    margin-bottom: 3rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2.5rem;
+    margin-top: 50px;
+}
+
+.project-card {
+    background-color: rgba(15, 23, 42, 0.8);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--border-color);
+    position: relative;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(96, 165, 250, 0.15);
+    border-color: var(--primary);
+}
+
+.project-badges {
+    padding: 1.5rem 1.5rem 0;
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+/* Badges por tecnología */
+.badge.html { background: rgba(227, 76, 38, 0.2); color: #e34c26; }
+.badge.css { background: rgba(38, 77, 228, 0.2); color: #264de4; }
+.badge.php { background: rgba(119, 123, 180, 0.2); color: #777bb4; }
+.badge.javascript { background: rgba(247, 223, 30, 0.2); color: #f7df1e; }
+.badge.react { background: rgba(97, 218, 251, 0.2); color: #61dafb; }
+.badge.nodejs { background: rgba(104, 160, 99, 0.2); color: #68a063; }
+.badge.java { background: rgba(0, 115, 150, 0.2); color: #007396; }
+.badge.spring { background: rgba(109, 179, 63, 0.2); color: #6db33f; }
+.badge.kubernetes { background: rgba(50, 108, 229, 0.2); color: #326ce5; }
+.badge.fastapi { background: rgba(0, 150, 136, 0.2); color: #009688; }
+.badge.mongodb { background: rgba(19, 170, 82, 0.2); color: #13aa52; }
+.badge.firebase { background: rgba(255, 165, 0, 0.2); color: #ffa500; }
+.badge.python { background: rgba(55, 118, 171, 0.2); color: #3776ab; }
+.badge.django { background: rgba(9, 46, 32, 0.2); color: #092e20; }
+.badge.postgres { background: rgba(51, 103, 145, 0.2); color: #336791; }
+
+.project-card h3 {
+    font-size: 1.4rem;
+    padding: 1.5rem 1.5rem 0.5rem;
+    color: #fff;
+}
+
+.project-card p {
+    color: var(--text-light);
+    padding: 0 1.5rem;
+    flex-grow: 1;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.project-tech {
+    padding: 1.5rem;
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: var(--primary);
+}
+
+.project-links {
+    display: flex;
+    gap: 1rem;
+    padding: 1.5rem;
+    border-top: 1px solid var(--border-color);
+}
+
+.link-btn {
+    flex: 1;
+    padding: 10px;
+    border-radius: 6px;
+    background-color: rgba(96, 165, 250, 0.1);
+    color: var(--primary);
+    text-decoration: none;
+    text-align: center;
+    font-weight: 600;
+    font-size: 0.9rem;
+    border: 1px solid var(--primary);
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+.link-btn:hover {
+    background-color: var(--primary);
+    color: var(--darker);
+}
+
 /* Navbar */
 .custom-navbar {
     background: rgba(15, 23, 42, 0.95);
@@ -235,63 +373,105 @@ body::before {
     display: inline-block;
 }
 
-/* Skills */
-.bg-dark-custom {
-    background: rgba(15, 23, 42, 0.5);
+/* Skills Section */
+.skills {
+    padding: 100px 20px;
+    background-color: var(--dark);
     border-top: 1px solid var(--border-color);
-    border-bottom: 1px solid var(--border-color);
+    position: relative;
+    z-index: 2;
 }
 
-.skill-category-header {
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+}
+
+.skill-category {
+    background-color: rgba(96, 165, 250, 0.05);
+    padding: 2.5rem;
+    border-radius: 12px;
+    border: 2px solid var(--border-color);
+    transition: all 0.3s ease;
+}
+
+.skill-category:hover {
+    border-color: var(--primary);
+    background-color: rgba(96, 165, 250, 0.1);
+    transform: translateY(-5px);
+}
+
+.skill-category h3 {
+    font-size: 1.4rem;
+    margin-bottom: 2rem;
+    color: var(--primary);
     display: flex;
     align-items: center;
-    gap: 1rem;
-    padding-bottom: 1rem;
-    border-bottom: 2px solid var(--border-color);
+    gap: 10px;
 }
 
-.skill-category-header i {
-    font-size: 1.8rem;
-    color: var(--primary);
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
 }
 
-.skill-category-header h3 {
-    margin: 0;
-    font-weight: 700;
-    font-size: 1.5rem;
-}
-
-.skill-card {
-    background: rgba(96, 165, 250, 0.05);
-    border: 2px solid var(--border-color);
-    border-radius: 16px;
-    padding: 1.5rem;
-    text-align: center;
+.skill-tag {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    border: 1px solid;
     transition: all 0.3s ease;
     cursor: default;
 }
 
-.skill-card:hover {
-    background: rgba(96, 165, 250, 0.1);
-    border-color: var(--primary);
-    transform: translateY(-5px);
+.skill-tag:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 212, 255, 0.3);
 }
 
-.skill-icon {
-    font-size: 2.5rem;
-    margin-bottom: 1rem;
-    display: flex;
-    justify-content: center;
-}
-
-.skill-card h5 {
-    font-weight: 700;
-    margin-bottom: 0.5rem;
-}
-
-.skill-card p {
-    font-size: 0.875rem;
-}
+/* Colores específicos por tecnología */
+.skill-tag.python { background: rgba(55, 118, 171, 0.15); color: #3776ab; border-color: #3776ab; }
+.skill-tag.javascript { background: rgba(247, 223, 30, 0.15); color: #f7df1e; border-color: #f7df1e; }
+.skill-tag.java { background: rgba(0, 115, 150, 0.15); color: #007396; border-color: #007396; }
+.skill-tag.go { background: rgba(0, 173, 216, 0.15); color: #00add8; border-color: #00add8; }
+.skill-tag.rust { background: rgba(206, 66, 43, 0.15); color: #ce422b; border-color: #ce422b; }
+.skill-tag.cplusplus { background: rgba(0, 89, 156, 0.15); color: #00599c; border-color: #00599c; }
+.skill-tag.sql { background: rgba(51, 103, 145, 0.15); color: #336791; border-color: #336791; }
+.skill-tag.html { background: rgba(227, 76, 38, 0.15); color: #e34c26; border-color: #e34c26; }
+.skill-tag.react { background: rgba(97, 218, 251, 0.15); color: #61dafb; border-color: #61dafb; }
+.skill-tag.vue { background: rgba(76, 164, 109, 0.15); color: #4ca46d; border-color: #4ca46d; }
+.skill-tag.bootstrap { background: rgba(123, 85, 205, 0.15); color: #7b55cd; border-color: #7b55cd; }
+.skill-tag.tailwind { background: rgba(6, 182, 212, 0.15); color: #06b6d4; border-color: #06b6d4; }
+.skill-tag.webpack { background: rgba(0, 150, 199, 0.15); color: #0096c7; border-color: #0096c7; }
+.skill-tag.typescript { background: rgba(43, 116, 137, 0.15); color: #2b7487; border-color: #2b7487; }
+.skill-tag.django { background: rgba(9, 46, 32, 0.15); color: #092e20; border-color: #092e20; }
+.skill-tag.fastapi { background: rgba(0, 150, 136, 0.15); color: #009688; border-color: #009688; }
+.skill-tag.nodejs { background: rgba(104, 160, 99, 0.15); color: #68a063; border-color: #68a063; }
+.skill-tag.express { background: rgba(144, 144, 144, 0.15); color: #909090; border-color: #909090; }
+.skill-tag.spring { background: rgba(109, 179, 63, 0.15); color: #6db33f; border-color: #6db33f; }
+.skill-tag.graphql { background: rgba(230, 23, 120, 0.15); color: #e61792; border-color: #e61792; }
+.skill-tag.postgres { background: rgba(51, 103, 145, 0.15); color: #336791; border-color: #336791; }
+.skill-tag.mysql { background: rgba(0, 102, 204, 0.15); color: #0066cc; border-color: #0066cc; }
+.skill-tag.mongodb { background: rgba(19, 170, 82, 0.15); color: #13aa52; border-color: #13aa52; }
+.skill-tag.redis { background: rgba(220, 56, 45, 0.15); color: #dc382d; border-color: #dc382d; }
+.skill-tag.elasticsearch { background: rgba(0, 150, 136, 0.15); color: #009688; border-color: #009688; }
+.skill-tag.firebase { background: rgba(255, 165, 0, 0.15); color: #ffa500; border-color: #ffa500; }
+.skill-tag.aws { background: rgba(255, 153, 0, 0.15); color: #ff9900; border-color: #ff9900; }
+.skill-tag.gcp { background: rgba(52, 127, 205, 0.15); color: #347fcf; border-color: #347fcf; }
+.skill-tag.docker { background: rgba(36, 150, 237, 0.15); color: #2496ed; border-color: #2496ed; }
+.skill-tag.kubernetes { background: rgba(50, 108, 229, 0.15); color: #326ce5; border-color: #326ce5; }
+.skill-tag.jenkins { background: rgba(204, 51, 0, 0.15); color: #cc3300; border-color: #cc3300; }
+.skill-tag.terraform { background: rgba(95, 67, 193, 0.15); color: #5f43c1; border-color: #5f43c1; }
+.skill-tag.git { background: rgba(240, 80, 40, 0.15); color: #f05028; border-color: #f05028; }
+.skill-tag.gitlab { background: rgba(252, 109, 38, 0.15); color: #fc6d26; border-color: #fc6d26; }
+.skill-tag.jira { background: rgba(0, 82, 204, 0.15); color: #0052cc; border-color: #0052cc; }
+.skill-tag.vscode { background: rgba(0, 120, 215, 0.15); color: #0078d7; border-color: #0078d7; }
+.skill-tag.postman { background: rgba(255, 124, 30, 0.15); color: #ff7c1e; border-color: #ff7c1e; }
+.skill-tag.linux { background: rgba(255, 200, 0, 0.15); color: #ffc800; border-color: #ffc800; }
 
 /* Projects */
 .project-card {
@@ -355,6 +535,86 @@ body::before {
 }
 
 /* Contact Form */
+.contact {
+    padding: 100px 20px;
+    background-color: var(--dark);
+    border-top: 1px solid var(--border-color);
+    position: relative;
+    z-index: 2;
+}
+
+.contact-subtitle {
+    text-align: center;
+    color: var(--text-light);
+    font-size: 1.1rem;
+    margin-bottom: 3rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.contact-content {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    align-items: start;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+    max-width: 100%;
+    margin: 0 auto;
+    width: 100%;
+    justify-content: center;
+}
+
+.info-card {
+    background-color: rgba(15, 23, 42, 0.8);
+    padding: 2rem;
+    border-radius: 12px;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 1px solid var(--border-color);
+    flex: 1;
+    min-width: 200px;
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    background-color: rgba(96, 165, 250, 0.05);
+    border-color: var(--primary);
+    color: inherit;
+    text-decoration: none;
+}
+
+.info-card i {
+    font-size: 2.5rem;
+    color: var(--primary);
+    margin-bottom: 1rem;
+}
+
+.info-card h3 {
+    margin-bottom: 0.8rem;
+    color: #fff;
+}
+
+.info-card p {
+    color: var(--primary);
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.info-card:hover p {
+    color: #fff;
+    text-decoration: underline;
+}
+
 .contact-form {
     background: rgba(96, 165, 250, 0.05);
     border: 2px solid var(--border-color);
@@ -448,16 +708,12 @@ footer {
         left: 30%;
     }
 
-    .skill-card {
-        padding: 1rem;
+    .skills-grid {
+        grid-template-columns: 1fr;
     }
 
-    .skill-card h5 {
-        font-size: 0.9rem;
-    }
-
-    .skill-icon {
-        font-size: 2rem;
+    .skill-category {
+        padding: 1.5rem;
     }
 
     .project-content {
@@ -522,26 +778,6 @@ footer {
         font-size: 1.2rem;
     }
 
-    .skill-card {
-        padding: 0.8rem;
-    }
-
-    .skill-icon {
-        font-size: 1.8rem;
-    }
-
-    .skill-category-header {
-        margin-bottom: 1rem;
-    }
-
-    .skill-category-header h3 {
-        font-size: 1.2rem;
-    }
-
-    .skill-category-header i {
-        font-size: 1.5rem;
-    }
-
     .contact-form {
         padding: 1rem;
         border-radius: 15px;
@@ -604,6 +840,32 @@ footer {
 
     .row.align-items-center.gap-5 {
         gap: 2rem !important;
+    }
+
+    .skills {
+        padding: 50px 20px;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .skill-category {
+        padding: 1.5rem;
+    }
+
+    .skill-category h3 {
+        font-size: 1.1rem;
+    }
+
+    .skill-tags {
+        gap: 0.5rem;
+    }
+
+    .skill-tag {
+        padding: 6px 12px;
+        font-size: 0.8rem;
     }
 }
 
